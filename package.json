@@ -29,7 +29,7 @@
     "node": ">=18"
   },
   "dependencies": {
-    "@iobroker/modbus": "^7.0.19"
+    "@iobroker/modbus": "^7.0.22"
   },
   "devDependencies": {
     "@iobroker/dev-server": "^0.8.0",
